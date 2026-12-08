@@ -212,9 +212,9 @@ app.get('/articles/entre-les-mots', function (req, res) {
     var params = req.params.params;
     res.render('entre-les-mots');
 });
-app.get('/articles/contact-hours-interview', function (req, res) {
+app.get('/articles/it-aint-where-youre-from', function (req, res) {
     var params = req.params.params;
-    res.render('contact-hours-interview');
+    res.render('it-aint-where-youre-from');
 });
 app.get('/ads', function (req, res) {
     var params = req.params.params;
